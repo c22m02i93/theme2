@@ -1,0 +1,609 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Newszine v10.1.3\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2016-08-25 13:21+0300\n"
+"Last-Translator: Игорь <dybabiz@ya.ru>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 1.8.8\n"
+"X-Poedit-SourceCharset: utf-8\n"
+"X-Poedit-KeywordsList: __;_e;__ngettext:1,2;_n:1,2;__ngettext_noop:1,2;_n_noop:1,2;_c,_nc:4c,1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Textdomain-Support: yes\n"
+"Language: ru\n"
+"X-Poedit-SearchPath-0: .\n"
+
+# @ newszine
+#: 404.php:33
+msgid "Oops! That page can&rsquo;t be found."
+msgstr "Ой! Это страница не может быть найдена."
+
+# @ newszine
+#: 404.php:37
+msgid "It looks like nothing was found at this location. Maybe try one of the links below or a search?"
+msgstr "Ничего не было найдено. Может попробовать одну из следующих ссылок или новый поиск?"
+
+# @ newszine
+#: archive.php:36
+#, php-format
+msgid "%s"
+msgstr ""
+
+# @ newszine
+#: archive.php:57 front-page.php:364 index.php:63 search.php:56
+msgid "<<"
+msgstr ""
+
+# @ newszine
+#: archive.php:58 search.php:57
+msgid ">>\t"
+msgstr ""
+
+# @ newszine
+#: comments.php:32
+#, php-format
+msgctxt "comments title"
+msgid "1 comment"
+msgid_plural "%1$s comments"
+msgstr[0] "1 комментарий"
+msgstr[1] "%1$s комментариев"
+
+# @ newszine
+#: comments.php:41 comments.php:68
+msgid "Comment navigation"
+msgstr "Навигация по комментариям"
+
+# @ newszine
+#: comments.php:44 comments.php:71
+msgid "Older Comments"
+msgstr "Старые комментарии"
+
+# @ newszine
+#: comments.php:45 comments.php:72
+msgid "Newer Comments"
+msgstr "Новые комментарии"
+
+# @ newszine
+#: comments.php:85
+msgid "Comments are closed."
+msgstr "Комментарии закрыты."
+
+# @ newszine
+#: front-page.php:365 index.php:64
+msgid ">>"
+msgstr ""
+
+# @ newszine
+#: fullwidth.php:74 template-parts/content-page.php:59
+msgid "Pages:"
+msgstr "Страницы: "
+
+# @ newszine
+#. translators: %s: Name of current post
+#. translators: %s: Name of current post
+#. translators: %s: Name of current post
+#: fullwidth.php:86 template-parts/content-page.php:71
+#: template-parts/content-single.php:76
+#, php-format
+msgid "Edit %s"
+msgstr "Изменить %s"
+
+# @ newszine
+#: functions.php:52
+msgid "Primary"
+msgstr "Основное"
+
+# @ newszine
+#: functions.php:118
+msgid "Sidebar"
+msgstr ""
+
+# @ newszine
+#: functions.php:128
+msgid "Front Page Widget Area"
+msgstr ""
+
+# @ newszine
+#: functions.php:139
+msgid "Footer Area Left"
+msgstr ""
+
+# @ newszine
+#: functions.php:149
+msgid "Footer Area Middle Section one"
+msgstr ""
+
+# @ newszine
+#: functions.php:158
+msgid "Footer Area Middle Section Two"
+msgstr ""
+
+# @ newszine
+#: functions.php:167
+msgid "Footer Area Right"
+msgstr ""
+
+# @ newszine
+#: functions.php:176
+msgid "Header Advertisement"
+msgstr "Реклама в шапке"
+
+# @ newszine
+#: functions.php:185
+msgid "Single Page Advertisement"
+msgstr ""
+
+# @ newszine
+#: functions.php:194
+msgid "Single Post Advertisement"
+msgstr ""
+
+# @ newszine
+#: header.php:34
+msgid "Breaking News"
+msgstr "Горячие новости"
+
+# @ newszine
+#: header.php:137
+msgid "Main Menu"
+msgstr "Главное Меню"
+
+# @ newszine
+#: header.php:144
+msgid "Toggle navigation"
+msgstr "Переключить навигацию"
+
+# @ newszine
+#: header.php:193
+msgid "Enter a keyword"
+msgstr "Введите запрос..."
+
+# @ newszine
+#: inc/customizer.php:31
+msgid "Upgrade To Newszine Pro"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:42 inc/customizer.php:43
+msgid "Theme Option"
+msgstr "Настройки темы"
+
+# @ newszine
+#: inc/customizer.php:56
+msgid "Top Header"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:57
+msgid "Configure Breaking News type and Social icons."
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:69
+msgid "Show or Hide Breaking News"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:84
+msgid "Choose Category"
+msgstr "Выберите категорию"
+
+# @ newszine
+#: inc/customizer.php:100
+msgid "Show or Hide Social Icons"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:113
+msgid "Facebook"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:127
+msgid "Twitter"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:141
+msgid "Google Plus"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:155
+msgid "Linkedin"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:169
+msgid "Skype Username"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:182
+msgid "Pinterest"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:195
+msgid "Sound Cloud"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:208
+msgid "WhatsApp User"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:221
+msgid "Youtube"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:235
+msgid "Slider Categories"
+msgstr "Категория слайдера"
+
+# @ newszine
+#: inc/customizer.php:236
+msgid "Select the Slider Category for Homepage."
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:248
+msgid "Show or Hide Main Slider"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:262
+msgid "Choose Main slider category"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:276 inc/customizer.php:290 inc/customizer.php:304
+msgid "Choose category"
+msgstr "Выберите категорию"
+
+# @ newszine
+#: inc/customizer.php:317
+msgid "Default Image"
+msgstr "Изображение по умолчанию"
+
+# @ newszine
+#: inc/customizer.php:318
+msgid "Display Default Images."
+msgstr "Дисплей по умолчанию изображения."
+
+# @ newszine
+#: inc/customizer.php:330
+msgid "Default Images."
+msgstr "Изображения по умолчанию."
+
+# @ newszine
+#: inc/customizer.php:341
+msgid "Footer Settings"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:342
+msgid "Footer Settings Section."
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:349
+msgid "Copyright &copy; 2016.Your Company."
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:354
+msgid "Copyright text"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:366
+msgid "Theme Layout"
+msgstr "Расположение"
+
+# @ newszine
+#: inc/customizer.php:367
+msgid "Theme Layout Option"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:372
+msgid "Front Page Sidebar"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:382 inc/customizer.php:407 inc/customizer.php:431
+#: inc/customizer.php:455 inc/customizer.php:480 inc/customizer.php:504
+msgid "Sidebar Position"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:387 inc/customizer.php:412 inc/customizer.php:436
+#: inc/customizer.php:460 inc/customizer.php:485 inc/customizer.php:509
+msgid "Left"
+msgstr "Слева"
+
+# @ newszine
+#: inc/customizer.php:388 inc/customizer.php:413 inc/customizer.php:437
+#: inc/customizer.php:461 inc/customizer.php:486 inc/customizer.php:510
+msgid "Right"
+msgstr "Справа"
+
+# @ newszine
+#: inc/customizer.php:389 inc/customizer.php:414 inc/customizer.php:438
+#: inc/customizer.php:462 inc/customizer.php:487 inc/customizer.php:511
+msgid "None"
+msgstr "Отсутствует"
+
+# @ newszine
+#: inc/customizer.php:397
+msgid "Category Sidebar"
+msgstr "Сайдбар категории"
+
+# @ newszine
+#: inc/customizer.php:421
+msgid "Single Post Sidebar"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:445
+msgid "Single Page Sidebar"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:470
+msgid "Search Page Sidebar"
+msgstr ""
+
+# @ newszine
+#: inc/customizer.php:494
+msgid "Page Not Found Sidebar"
+msgstr ""
+
+# @ newszine
+#: inc/extras.php:41
+msgid "Home"
+msgstr "Главная"
+
+# @ newszine
+#: inc/extras.php:126
+msgid "Articles posted by "
+msgstr "Автор записи"
+
+# @ newszine
+#: inc/extras.php:129
+msgid "Error 404"
+msgstr ""
+
+# @ newszine
+#: inc/extras.php:134
+msgid "Page"
+msgstr "Страница "
+
+# @ newszine
+#: inc/extras.php:160
+msgid "Full Name*"
+msgstr "Имя*"
+
+# @ newszine
+#: inc/extras.php:163
+msgid "Email Address*"
+msgstr "Email адрес *"
+
+# @ newszine
+#: inc/extras.php:166
+msgid "Website"
+msgstr "Веб-сайт"
+
+# @ newszine
+#: inc/extras.php:177
+msgid "Leave a comment."
+msgstr "Отставить комментарий."
+
+# @ newszine
+#: inc/extras.php:180
+msgid "Your email address will not be published. Required fields are marked"
+msgstr ""
+
+# @ newszine
+#: inc/extras.php:181
+msgid "Leave a comment"
+msgstr "Комментировать"
+
+# @ newszine
+#: inc/extras.php:267
+msgid "Select"
+msgstr "Выбрать"
+
+# @ newszine
+#: inc/extras.php:336
+msgid "edit"
+msgstr "редактировать"
+
+# @ newszine
+#: inc/wp_bootstrap_navwalker.php:169
+msgid "Add a menu"
+msgstr "Добавить меню"
+
+# @ newszine
+#: search.php:37
+#, php-format
+msgid "Search Results for: %s"
+msgstr "Результаты поиска: %s"
+
+# @ newszine
+#: searchform.php:2
+msgctxt "placeholder"
+msgid "Enter another keywords"
+msgstr "Введите ключевые слова"
+
+# @ newszine
+#: searchform.php:2
+msgctxt "label"
+msgid "Search for:"
+msgstr "Поиск для:"
+
+# @ newszine
+#: template-parts/content-none.php:33
+msgid "Nothing Found."
+msgstr "Ничего не найдено."
+
+# @ newszine
+#: template-parts/content-none.php:38
+#, php-format
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "Готовы опубликовать свою первую запись? <a href=\"%1$s\">Начните здесь</a>."
+
+# @ newszine
+#: template-parts/content-none.php:42
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Извините, но по данным критериям поиска ничего не найдено. Пожалуйста, попробуйте другие слова."
+
+# @ newszine
+#: template-parts/content-none.php:47
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Кажется, мы не можем найти то, что вы ищете. Возможно, поиск может помочь."
+
+# @ newszine
+#: template-parts/content-search.php:37 template-parts/content-single.php:153
+#: template-parts/content.php:46 widget/latest.php:202 widget/newszine.php:230
+#: widget/newszine.php:323 widget/widgets.php:197 widget/widgets.php:425
+msgid "Read More"
+msgstr "Подробнее"
+
+# @ newszine
+#: template-parts/content-single.php:120
+msgid "Related Posts"
+msgstr "Похожие записи"
+
+# @ newszine
+#: widget/latest.php:21
+msgid "Home Page Latest Posts Column"
+msgstr ""
+
+# @ newszine
+#: widget/latest.php:23 widget/newszine.php:20 widget/widgets.php:20
+#: widget/widgets.php:249
+msgid "Show posts selected category"
+msgstr "Показать последние записи из выбранной рубрики"
+
+# @ newszine
+#: widget/latest.php:37 widget/newszine.php:34
+msgid "1"
+msgstr ""
+
+# @ newszine
+#: widget/latest.php:37 widget/newszine.php:34
+msgid "2"
+msgstr ""
+
+# @ newszine
+#: widget/latest.php:37 widget/newszine.php:34
+msgid "3"
+msgstr ""
+
+# @ newszine
+#: widget/latest.php:37 widget/newszine.php:34 widget/widgets.php:263
+msgid "4"
+msgstr ""
+
+# @ newszine
+#: widget/latest.php:37 widget/newszine.php:34
+msgid "5"
+msgstr ""
+
+# @ newszine
+#: widget/latest.php:37 widget/newszine.php:34 widget/widgets.php:34
+msgid "6"
+msgstr ""
+
+# @ newszine
+#: widget/latest.php:37 widget/newszine.php:34
+msgid "7"
+msgstr ""
+
+# @ newszine
+#: widget/latest.php:49 widget/newszine.php:53 widget/widgets.php:46
+#: widget/widgets.php:275
+msgid "Select Category"
+msgstr "Выберите рубрику"
+
+# @ newszine
+#: widget/latest.php:52 widget/newszine.php:56 widget/widgets.php:49
+#: widget/widgets.php:278
+msgid "From Recent Posts"
+msgstr ""
+
+# @ newszine
+#: widget/latest.php:70 widget/widgets.php:67 widget/widgets.php:296
+msgid "Select Number of Post"
+msgstr "Выберите количество записей"
+
+# @ newszine
+#: widget/latest.php:80 widget/newszine.php:95 widget/widgets.php:77
+#: widget/widgets.php:306
+msgid "Note: Some of the features only work in \"Home main content area\" due to minimum width in other areas."
+msgstr ""
+
+# @ newszine
+#: widget/latest.php:153 widget/newszine.php:182 widget/newszine.php:275
+#: widget/widgets.php:148 widget/widgets.php:377
+msgid "Recent Posts"
+msgstr "Свежие записи"
+
+# @ newszine
+#: widget/latest.php:157
+msgid "Latest"
+msgstr "Последнее"
+
+# @ newszine
+#: widget/newszine.php:18
+msgid " Home Page Half Posts Column"
+msgstr ""
+
+# @ newszine
+#: widget/newszine.php:43
+msgid "Layout Left"
+msgstr ""
+
+# @ newszine
+#: widget/newszine.php:43
+msgid "Layout Right"
+msgstr ""
+
+# @ newszine
+#: widget/newszine.php:75
+msgid "Select Numnber of Post"
+msgstr ""
+
+# @ newszine
+#: widget/newszine.php:85
+msgid "Select Layout"
+msgstr ""
+
+# @ newszine
+#: widget/widgets.php:18
+msgid " Home Page 100% Posts Column"
+msgstr ""
+
+# @ newszine
+#: widget/widgets.php:34
+msgid "12"
+msgstr ""
+
+# @ newszine
+#: widget/widgets.php:247
+msgid "Home Page Horizontal Posts Column"
+msgstr ""
+
+# @ newszine
+#: widget/widgets.php:263
+msgid "8"
+msgstr ""

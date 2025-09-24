@@ -1,0 +1,64 @@
+/*  
+Theme Name: GlossyBlue
+Theme URI: 
+Description: WP glossy theme designed by N.Design Studio.
+Version: 1.4
+Author: Nick La
+Author URI: This theme was designed and built by Nick La.
+*/
+
+
+@media screen and (max-width: 980px) {
+body {
+width: 100%;
+float: none;
+background: none;
+font-size: 180%;
+   }
+
+#content, #primary, #secondary {
+width: 100%;
+float: none;
+margin: 10px 0;
+}
+
+
+#sitebar {
+width: 100%;
+display: none;
+float: none;
+margin: 10px 0;
+font-size: 160%;
+}
+
+#menu2 {
+display: none;
+}
+
+#commentform {
+display: none;
+}
+#footer {
+display: none;
+}
+
+.more-link {
+display: none;
+}
+#credits {
+display: none;
+}
+
+.post-cat {
+font-size: 160%;
+}
+
+.post-date {
+display: none;
+}
+
+#share42 {
+display: none;
+
+}
+}
